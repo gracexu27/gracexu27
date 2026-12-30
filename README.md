@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/gracexu27/grace-site/main/public/favicon.svg" width="56" align="right" alt="" />
 
-# Hi, I'm Grace
+# Hi, I'm Grace!
 
 I'm a sophomore at **Johns Hopkins** studying Computer Science and Cognitive Science, with a minor in Applied Math & Statistics.
 
