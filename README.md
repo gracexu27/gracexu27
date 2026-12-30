@@ -1,22 +1,11 @@
-<!-- Template:
-[![Hackathons](https://img.shields.io/badge/Hackathons-80%2B-brightgreen?style=flat-square)](https://github.com/mlhacks)
-[![Followers](https://img.shields.io/github/followers/mlhacks?label=Followers&style=flat-square)](https://github.com/mlhacks)
+<img src="https://raw.githubusercontent.com/gracexu27/grace-site/main/public/favicon.svg" width="56" align="right" alt="" />
 
-## About
-👋 Heyo, I'm [Your Name]. I'm a [Your Title] at [Your Company]. I work on [describe your work and technical focus, e.g., "web services, demos, and hackathon projects with a focus on Python, JavaScript/TypeScript, and lightweight web apps."]
+# Hi, I'm Grace
 
-- 📍 Location: [Your City, State]
-- 🎓 Education: [Your University or School]
-- 📅 Hacking Since: [Year you started coding/hacking]
+I'm a sophomore at **Johns Hopkins** studying Computer Science and Cognitive Science, with a minor in Applied Math & Statistics.
 
-## Featured Projects
-- 🎲 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_1
-- 🛠️ [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_2
-- 🤖 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_3
+I'm curious about people: how we work biologically, how we think and behave, and how we come together. I love building technology centered around people.
 
-## Tech & Interests
-- 🧰 Languages: [Language 1], [Language 2], [Language 3]
-- 🔭 Focus: [Area of Focus 1], [Area of Focus 2]
-- ❤️ Interests: [Interest 1], [Interest 2], [Interest 3]
--->
-
+- 🔬 **Interests:** computational biology · sports analytics & data science · computational linguistics
+- 🤝 **On campus:** HopHacks · Women in Computer Science · Data Science Club
+- ☕ **Off the keyboard:** former barista, modern dance, crochet, language learning
