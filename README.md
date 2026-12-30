@@ -6,6 +6,6 @@ I'm a sophomore at **Johns Hopkins** studying Computer Science and Cognitive Sci
 
 I'm curious about people: how we work biologically, how we think and behave, and how we come together. I love building technology centered around people.
 
-- 🔬 **Interests:** computational biology · sports analytics & data science · computational linguistics
+- 🔬 **Interests:** computational biology · data science & analytics · computational linguistics
 - 🤝 **On campus:** HopHacks · Women in Computer Science · Data Science Club
 - ☕ **Off the keyboard:** former barista, modern dance, crochet, language learning
