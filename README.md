@@ -9,3 +9,5 @@ I'm curious about people: how we work biologically, how we think and behave, and
 - 🔬 **Interests:** computational biology · data science & analytics · computational linguistics
 - 🤝 **On campus:** HopHacks · Women in Computer Science · Data Science Club
 - ☕ **Off the keyboard:** former barista, modern dance, crochet, language learning
+
+🍅 **Come say hi on my website:** [grace-site.gracexu6623.workers.dev](https://grace-site.gracexu6623.workers.dev)
